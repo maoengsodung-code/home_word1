@@ -1,6 +1,6 @@
 # Retail Sales Analysis
 
->This README demonstrates how to document a data analysis project. The business, dataset description, and sample figures below are illustrative. Replace them with details and results from your own project before publishing.
+> This README demonstrates how to document a data analysis project. The business, dataset description, and sample figures below are illustrative. Replace them with details and results from your own project before publishing.
 
 ## 1. Project Title
 
@@ -150,7 +150,7 @@ Install the following before starting:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/retail-sales-analysis.git
+   https://github.com/maoengsodung-code/home_word1.git
    ```
 
 2. Open the project folder:
@@ -206,7 +206,7 @@ retail-sales-analysis/
 └── README.md
 ```
 
-###  `requirements.txt`
+### `requirements.txt`
 
 ```text
 pandas
